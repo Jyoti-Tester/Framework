@@ -1,0 +1,74 @@
+2026-04-15 09:31:45,600 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-15 09:32:26,415 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-15 22:41:20,793 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-15 22:45:55,498 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:14:37,812 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:20:52,350 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:21:00,365 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:21:16,484 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:22:36,233 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:22:38,653 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:22:42,014 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:45:47,132 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:45:48,418 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-16 08:45:54,242 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:11:36,576 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:11:39,159 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:11:40,618 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:17:26,501 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:17:29,603 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:17:30,739 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:21:38,813 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:21:39,608 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:21:42,355 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:40:49,336 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:40:51,257 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:40:53,808 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:44:04,163 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:44:04,679 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:44:09,152 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:47:39,687 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:47:40,178 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:47:43,465 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:48:29,102 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:48:33,355 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:48:34,891 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:58:40,143 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:59:03,663 INFO  test.DemoLoginTest - Susscessfully logged
+2026-04-28 16:59:46,802 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-02 23:42:07,040 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-02 23:42:08,598 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-02 23:42:14,414 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-03 18:34:49,059 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-03 18:34:50,866 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-03 18:35:05,420 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-04 09:29:44,714 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-04 09:29:45,706 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-04 09:29:48,658 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-04 09:29:49,718 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-04 09:29:53,998 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-04 09:29:55,255 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-04 09:30:00,159 INFO  test.DemoLoginTest - Browser closed
+2026-05-04 09:30:00,283 INFO  test.DemoLoginTest - Browser closed
+2026-05-04 09:30:02,189 INFO  test.DemoLoginTest - Browser closed
+2026-05-04 09:37:21,693 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-04 09:37:22,966 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-04 09:37:34,077 INFO  test.DemoLoginTest - Screenshot captured: C:\Users\Bhagyashree\eclipse-workspace\Selenium-framework/screenshots/verifyValidLogin_20260504093733.png
+2026-05-04 09:37:35,775 INFO  test.DemoLoginTest - Browser closed
+2026-05-11 15:08:53,785 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-11 15:08:54,643 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-11 15:08:59,191 INFO  test.DemoLoginTest - Browser closed
+2026-05-11 15:09:24,833 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-11 15:09:25,961 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-11 15:09:27,550 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-11 15:09:29,035 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-11 15:09:33,345 INFO  test.DemoLoginTest - Browser closed
+2026-05-11 15:09:40,877 INFO  test.DemoLoginTest - Screenshot captured: C:\Users\Bhagyashree\eclipse-workspace\Selenium-framework/screenshots/verifyValidLogin_20260511150940.png
+2026-05-11 15:09:41,250 INFO  test.DemoLoginTest - Browser closed
+2026-05-11 15:27:58,204 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-11 15:27:59,351 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-11 15:28:11,062 INFO  test.DemoLoginTest - Screenshot captured: C:\Users\Bhagyashree\eclipse-workspace\Selenium-framework/screenshots/verifyValidLogin_20260511152810.png
+2026-05-11 15:28:12,139 INFO  test.DemoLoginTest - Browser closed
+2026-05-11 15:28:49,330 INFO  test.DemoLoginTest - Browser launched and application opened
+2026-05-11 15:28:50,702 INFO  test.DemoLoginTest - Susscessfully logged
+2026-05-11 15:29:00,833 INFO  test.DemoLoginTest - Browser closed
